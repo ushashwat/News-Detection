@@ -1,0 +1,278 @@
+{
+  "cv_results": [
+    {
+      "vectoriser": "bag_of_words",
+      "accuracy_mean": 0.9912,
+      "accuracy_std": 0.0016,
+      "macro_f1_mean": 0.9839,
+      "macro_f1_std": 0.0029
+    },
+    {
+      "vectoriser": "tfidf_words",
+      "accuracy_mean": 0.9874,
+      "accuracy_std": 0.0013,
+      "macro_f1_mean": 0.9772,
+      "macro_f1_std": 0.0023
+    },
+    {
+      "vectoriser": "tfidf_ngrams",
+      "accuracy_mean": 0.9918,
+      "accuracy_std": 0.0019,
+      "macro_f1_mean": 0.985,
+      "macro_f1_std": 0.0034
+    },
+    {
+      "vectoriser": "tfidf_word_and_char",
+      "accuracy_mean": 0.9975,
+      "accuracy_std": 0.0013,
+      "macro_f1_mean": 0.9954,
+      "macro_f1_std": 0.0024
+    }
+  ],
+  "test_evaluation": {
+    "vectoriser": "tfidf_word_and_char",
+    "majority_baseline_accuracy": 0.8373,
+    "metrics": {
+      "accuracy": 0.9976,
+      "macro_f1": 0.9956,
+      "fake_f1": 0.9926,
+      "fake_precision": 0.9926,
+      "fake_recall": 0.9926,
+      "roc_auc": 0.9999,
+      "pr_auc": 0.9994
+    },
+    "confusion_matrix": [
+      [
+        4169,
+        6
+      ],
+      [
+        6,
+        805
+      ]
+    ],
+    "classification_report": {
+      "Real (0)": {
+        "precision": 0.9986,
+        "recall": 0.9986,
+        "f1-score": 0.9986,
+        "support": 4175
+      },
+      "Fake (1)": {
+        "precision": 0.9926,
+        "recall": 0.9926,
+        "f1-score": 0.9926,
+        "support": 811
+      },
+      "accuracy": 0.9976,
+      "macro avg": {
+        "precision": 0.9956,
+        "recall": 0.9956,
+        "f1-score": 0.9956,
+        "support": 4986
+      },
+      "weighted avg": {
+        "precision": 0.9976,
+        "recall": 0.9976,
+        "f1-score": 0.9976,
+        "support": 4986
+      }
+    }
+  },
+  "raw_vs_cleaned": {
+    "raw": {
+      "metrics": {
+        "accuracy": 0.9994,
+        "macro_f1": 0.9989,
+        "fake_f1": 0.9981,
+        "fake_precision": 0.9988,
+        "fake_recall": 0.9975,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0
+      },
+      "top_weights": {
+        "top_fake": [
+          {
+            "feature": "word__image",
+            "weight": 5.063
+          },
+          {
+            "feature": "word__featured",
+            "weight": 4.869
+          },
+          {
+            "feature": "word__featured image",
+            "weight": 4.854
+          },
+          {
+            "feature": "word__getty",
+            "weight": 4.313
+          },
+          {
+            "feature": "char__.th",
+            "weight": 4.309
+          },
+          {
+            "feature": "char__mag",
+            "weight": 4.244
+          },
+          {
+            "feature": "char__ s ",
+            "weight": 4.184
+          },
+          {
+            "feature": "word__getty images",
+            "weight": 4.035
+          },
+          {
+            "feature": "char__ t ",
+            "weight": 3.785
+          },
+          {
+            "feature": "word__images",
+            "weight": 3.77
+          }
+        ],
+        "top_real": [
+          {
+            "feature": "word__reuters",
+            "weight": -3.432
+          },
+          {
+            "feature": "char__,\u201d ",
+            "weight": -2.827
+          },
+          {
+            "feature": "char__ - ",
+            "weight": -2.819
+          },
+          {
+            "feature": "word__said",
+            "weight": -2.754
+          },
+          {
+            "feature": "char__\u2019s ",
+            "weight": -2.712
+          },
+          {
+            "feature": "char__reu",
+            "weight": -2.589
+          },
+          {
+            "feature": "char__eut",
+            "weight": -2.576
+          },
+          {
+            "feature": "char__.\u201d ",
+            "weight": -2.286
+          },
+          {
+            "feature": "char__(re",
+            "weight": -2.266
+          },
+          {
+            "feature": "char__ute",
+            "weight": -2.254
+          }
+        ]
+      }
+    },
+    "cleaned": {
+      "metrics": {
+        "accuracy": 0.9976,
+        "macro_f1": 0.9956,
+        "fake_f1": 0.9926,
+        "fake_precision": 0.9926,
+        "fake_recall": 0.9926,
+        "roc_auc": 0.9999,
+        "pr_auc": 0.9994
+      },
+      "top_weights": {
+        "top_fake": [
+          {
+            "feature": "char__.th",
+            "weight": 6.033
+          },
+          {
+            "feature": "word__just",
+            "weight": 3.902
+          },
+          {
+            "feature": "word__trump",
+            "weight": 3.886
+          },
+          {
+            "feature": "char__() ",
+            "weight": 3.371
+          },
+          {
+            "feature": "char__ ()",
+            "weight": 3.327
+          },
+          {
+            "feature": "char__ t ",
+            "weight": 2.984
+          },
+          {
+            "feature": "word__gop",
+            "weight": 2.797
+          },
+          {
+            "feature": "char__.in",
+            "weight": 2.393
+          },
+          {
+            "feature": "char__017",
+            "weight": 2.356
+          },
+          {
+            "feature": "char__s.t",
+            "weight": 2.353
+          }
+        ],
+        "top_real": [
+          {
+            "feature": "char__,\" ",
+            "weight": -4.791
+          },
+          {
+            "feature": "word__said",
+            "weight": -4.016
+          },
+          {
+            "feature": "char__.\" ",
+            "weight": -3.839
+          },
+          {
+            "feature": "char__ u.",
+            "weight": -3.315
+          },
+          {
+            "feature": "char__u.s",
+            "weight": -3.232
+          },
+          {
+            "feature": "char__.s.",
+            "weight": -3.213
+          },
+          {
+            "feature": "char__sai",
+            "weight": -3.21
+          },
+          {
+            "feature": "char__ \"i",
+            "weight": -3.118
+          },
+          {
+            "feature": "char__aid",
+            "weight": -2.925
+          },
+          {
+            "feature": "char__ \"t",
+            "weight": -2.792
+          }
+        ]
+      }
+    }
+  }
+}
